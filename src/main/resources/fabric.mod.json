@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "realmspack",
+  "version": "1.0.0",
+  "name": "Four Realms",
+  "description": "A fantasy realms modpack core: Sylvandar, Lunareth, Thalassar and Umbrath.",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.example.realmspack.FourRealmsMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
